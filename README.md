@@ -36,6 +36,6 @@ Project Features
 
 Author
 
-Irfan Uddin
-Roll No: 1929
+Irfan Uddin                                                             
+Roll No: 1929                                         
 BIT, University of Malakand
